@@ -1,0 +1,2 @@
+@extends('layouts.app')
+@section('content')<main class="container"><h1>Edit user</h1>@include('admin.nav')<form class="form" method="POST" action="{{ route('admin.users.update',$user) }}">@csrf @method('PUT')<label>Name<input name="name" value="{{ old('name',$user->name) }}" required></label><label>Email<input name="email" type="email" value="{{ old('email',$user->email) }}" required></label><button class="btn" style="margin-top:20px">Save</button></form></main>@endsection

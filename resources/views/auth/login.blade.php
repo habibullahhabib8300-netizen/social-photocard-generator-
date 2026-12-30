@@ -1,0 +1,2 @@
+@extends('layouts.app')
+@section('content')<main class="container"><form class="form" method="POST" action="{{ route('login') }}">@csrf<h1>Login</h1>@error('email')<p class="error">{{ $message }}</p>@enderror<label>Email<input name="email" type="email" required></label><label>Password<input name="password" type="password" required></label><label><input name="remember" type="checkbox" value="1" style="width:auto"> Remember me</label><button class="btn" style="margin-top:20px">Login</button></form></main>@endsection
